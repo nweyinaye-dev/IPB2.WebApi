@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="IPB2.EFCore.Database/IPB2.EFCore.Database.csproj" />
+  <Project Path="IPB2.JsonToDB/IPB2.JsonToDB.csproj" Id="a68c84da-0cb3-4ba2-a3de-7f910250d720" />
+  <Project Path="IPB2.WebApi/IPB2.WebApi.csproj" />
+</Solution>
